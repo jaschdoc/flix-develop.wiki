@@ -26,7 +26,7 @@ $ git pull
 ```
 
 My IntelliJ font settings are:
-* Font size 18
+* Editor > Font > Size: 22.0
 
 
 Here's a short list of the Flix keywords (may be out of date) for IntelliJ highlighting
