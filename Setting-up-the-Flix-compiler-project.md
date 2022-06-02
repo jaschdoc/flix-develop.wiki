@@ -27,6 +27,8 @@ $ git pull
 
 My IntelliJ font settings are:
 * Editor > Font > Size: 22.0
+* Editor > File Types > Add Flix (Description: Flix, Line Comment: `//`, Block Comment start: `/*`, Block Comment end `*/`) - Check support boxes and add keywords below.
+* Add `lib` jars to library instead of using Gradle
 
 
 Here's a short list of the Flix keywords (may be out of date) for IntelliJ highlighting
