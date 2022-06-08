@@ -104,6 +104,7 @@ select
 set
 solve
 spawn
+static
 true
 try
 type
