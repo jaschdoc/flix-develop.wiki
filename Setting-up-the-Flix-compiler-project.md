@@ -125,6 +125,7 @@ reifyType
 Impure
 Pure
 Read
+Region
 Type
 Write
 ef
