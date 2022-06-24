@@ -131,7 +131,6 @@ Write
 ef
 ef1
 ef2
-reg
 ```
 
 **4**
