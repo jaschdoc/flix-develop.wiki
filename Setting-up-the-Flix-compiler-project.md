@@ -62,6 +62,7 @@ chan
 class
 def
 deref
+discard
 else
 enum
 exists
