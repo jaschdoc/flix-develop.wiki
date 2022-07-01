@@ -62,7 +62,6 @@ chan
 class
 def
 deref
-discard
 else
 enum
 exists
@@ -137,4 +136,5 @@ ef2
 **4**
 ```
 @test
+discard
 ```
