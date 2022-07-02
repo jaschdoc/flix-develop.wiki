@@ -64,11 +64,9 @@ def
 deref
 else
 enum
-exists
 f32
 f64
 false
-forall
 force
 i16
 i32
