@@ -115,6 +115,27 @@ with
 yield
 ```
 
+
+**2**
+```
+reify
+reifyBool
+reifyEff
+reifyType
+```
+
+**3**
+```
+Impure
+Pure
+Read
+Type
+Write
+ef
+ef1
+ef2
+```
+
 **4**
 ```
 @test
