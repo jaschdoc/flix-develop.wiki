@@ -96,6 +96,7 @@ null
 opaque
 or
 override
+par
 project
 pub
 ref
