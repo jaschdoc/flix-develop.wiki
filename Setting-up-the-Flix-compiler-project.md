@@ -62,6 +62,7 @@ chan
 class
 def
 deref
+eff
 else
 enum
 exists
