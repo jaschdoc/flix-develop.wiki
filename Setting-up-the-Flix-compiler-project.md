@@ -129,6 +129,7 @@ reifyType
 
 **3**
 ```
+IO
 Impure
 Pure
 Read
