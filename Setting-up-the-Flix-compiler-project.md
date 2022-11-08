@@ -108,6 +108,7 @@ select
 solve
 spawn
 static
+supercast
 true
 try
 type
