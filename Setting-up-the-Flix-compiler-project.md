@@ -123,8 +123,6 @@ yield
 **2**
 
 ```
-reify
-reifyBool
 reifyEff
 reifyType
 ```
