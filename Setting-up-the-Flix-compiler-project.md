@@ -69,6 +69,7 @@ enum
 f32
 f64
 false
+ff
 for
 force
 foreach
@@ -112,6 +113,7 @@ supercast
 true
 try
 type
+typematch
 upcast
 use
 where
@@ -123,8 +125,6 @@ yield
 **2**
 
 ```
-reifyEff
-reifyType
 ```
 
 **3**
