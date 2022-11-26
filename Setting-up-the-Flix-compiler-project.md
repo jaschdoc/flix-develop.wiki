@@ -109,7 +109,7 @@ select
 solve
 spawn
 static
-supercast
+super_cast
 true
 try
 type
