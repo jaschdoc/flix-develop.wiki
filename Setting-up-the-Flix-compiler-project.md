@@ -114,6 +114,7 @@ true
 try
 type
 typematch
+unsafe_cast
 upcast
 use
 where
