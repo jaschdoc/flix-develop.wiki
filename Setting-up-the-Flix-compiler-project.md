@@ -132,6 +132,7 @@ yield
 ```
 IO
 Impure
+NonDet
 Pure
 Read
 Type
