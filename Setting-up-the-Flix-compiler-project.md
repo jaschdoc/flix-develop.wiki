@@ -71,6 +71,8 @@ f64
 false
 ff
 for
+forA
+forM
 force
 foreach
 from
