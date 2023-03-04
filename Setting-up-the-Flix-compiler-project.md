@@ -71,8 +71,6 @@ f64
 false
 ff
 for
-forA
-forM
 force
 foreach
 from
@@ -94,7 +92,6 @@ let
 match
 mod
 namespace
-new
 not
 null
 or
