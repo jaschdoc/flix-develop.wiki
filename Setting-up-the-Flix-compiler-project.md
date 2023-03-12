@@ -31,7 +31,7 @@ My IntelliJ font settings are:
 * Add `lib` jars to library instead of using Gradle
 
 
-Here's a short list of the Flix keywords (may be out of date) for IntelliJ highlighting
+Here's a list of the Flix keywords (may be out of date) for IntelliJ highlighting
 
 **1**
 ```
@@ -115,7 +115,9 @@ true
 try
 type
 typematch
-unsafe_cast
+checked_cast
+checked_ecast
+unchecked_cast
 upcast
 use
 where
