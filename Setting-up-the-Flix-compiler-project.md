@@ -58,7 +58,8 @@ and
 as
 case
 catch
-chan
+checked_cast
+checked_ecast
 class
 def
 deref
@@ -108,17 +109,12 @@ rem
 resume
 select
 solve
-spawn
 static
-super_cast
 true
 try
 type
 typematch
-checked_cast
-checked_ecast
 unchecked_cast
-upcast
 use
 where
 with
