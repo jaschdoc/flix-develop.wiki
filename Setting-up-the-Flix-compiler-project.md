@@ -95,6 +95,7 @@ let
 match
 mod
 namespace
+new
 not
 null
 or
