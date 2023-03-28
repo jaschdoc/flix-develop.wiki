@@ -77,6 +77,7 @@ forM
 force
 foreach
 from
+get
 i16
 i32
 i64
@@ -109,6 +110,7 @@ region
 rem
 resume
 select
+set
 solve
 static
 true
