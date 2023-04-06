@@ -2,6 +2,10 @@
 
 * https://docs.scala-lang.org/scala3/guides/migration/tooling-migration-mode.html
 * https://docs.scala-lang.org/scala3/guides/migration/incompatibility-table.html
+* https://docs.gradle.org/current/dsl/org.gradle.language.scala.tasks.BaseScalaCompileOptions.html
+* https://docs.gradle.org/current/dsl/org.gradle.api.tasks.scala.ScalaCompile.html
+* https://docs.gradle.org/current/dsl/org.gradle.api.tasks.scala.ScalaCompile.html#org.gradle.api.tasks.scala.ScalaCompile:scalaCompileOptions
+* https://docs.gradle.org/current/userguide/scala_plugin.html
 
 # Progress
 
