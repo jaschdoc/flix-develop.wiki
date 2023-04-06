@@ -14,6 +14,9 @@
 * https://mvnrepository.com/artifact/org.scala-lang/scala-reflect
 * https://docs.scala-lang.org/scala3/guides/migration/tutorial-macro-cross-building.html
 * https://docs.scala-lang.org/scala3/guides/migration/incompat-dropped-features.html
+* https://github.com/scala/scala-parser-combinators
+* https://github.com/sirthias/parboiled
+* https://mvnrepository.com/artifact/org.parboiled/parboiled_3
 
 # Progress
 
@@ -35,4 +38,4 @@ Maybe this last part can also be invoked from Gradle.
 
 # Questions
 
-What do we do with Scala reflect and the parser library that uses macros?
+What do we do with Scala reflect and the parser library that uses macros? Maybe replace with `scala-parser-combinators`
