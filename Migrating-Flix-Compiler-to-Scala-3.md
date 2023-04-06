@@ -1,3 +1,5 @@
+**I think the correct way to do this is to build everything via Gradle.**
+
 # Resources
 
 * https://docs.scala-lang.org/scala3/guides/migration/tooling-migration-mode.html
@@ -6,6 +8,10 @@
 * https://docs.gradle.org/current/dsl/org.gradle.api.tasks.scala.ScalaCompile.html
 * https://docs.gradle.org/current/dsl/org.gradle.api.tasks.scala.ScalaCompile.html#org.gradle.api.tasks.scala.ScalaCompile:scalaCompileOptions
 * https://docs.gradle.org/current/userguide/scala_plugin.html
+* https://docs.scala-lang.org/scala3/guides/macros/reflection.html
+* https://mvnrepository.com/artifact/org.scala-lang/scala3-library_3/3.2.2
+* https://mvnrepository.com/artifact/org.scala-lang/scala3-compiler_3/3.2.2
+* https://mvnrepository.com/artifact/org.scala-lang/scala-reflect
 
 # Progress
 
