@@ -12,6 +12,8 @@
 * https://mvnrepository.com/artifact/org.scala-lang/scala3-library_3/3.2.2
 * https://mvnrepository.com/artifact/org.scala-lang/scala3-compiler_3/3.2.2
 * https://mvnrepository.com/artifact/org.scala-lang/scala-reflect
+* https://docs.scala-lang.org/scala3/guides/migration/tutorial-macro-cross-building.html
+* https://docs.scala-lang.org/scala3/guides/migration/incompat-dropped-features.html
 
 # Progress
 
@@ -30,3 +32,7 @@ scalac -rewrite -source:3.0-migration main/src/ca/uwaterloo/flix/Main.scala
 ```
 
 Maybe this last part can also be invoked from Gradle.
+
+# Questions
+
+What do we do with Scala reflect and the parser library that uses macros?
